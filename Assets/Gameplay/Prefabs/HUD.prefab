@@ -873,6 +873,11 @@ MonoBehaviour:
   victoryColor: {r: 1, g: 0.84, b: 0.35, a: 1}
   defeatColor: {r: 0.93, g: 0.36, b: 0.3, a: 1}
   resultsDelay: 2.2
+  warningColor: {r: 1, g: 0.45, b: 0.35, a: 1}
+  layout: 0
+  mobileVariant: {fileID: 777737794443161196, guid: 50ad813e4cfd44c499ee82cf87267484,
+    type: 3}
+  choice: 0
 --- !u!223 &6661478775935671612
 Canvas:
   m_ObjectHideFlags: 0
